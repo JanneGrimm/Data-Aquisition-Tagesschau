@@ -1,0 +1,5 @@
+[deps]
+CodecZlib = "944b1d66-785c-5afd-91f1-9de20f533193"
+Glob = "c27321d9-0574-5035-807b-f59d2c89b15c"
+HTTP = "cd3eb016-35fb-5094-929b-558a96fad6f3"
+SMTPClient = "c35d69d1-b747-5018-a192-25bc5e63c83d"
