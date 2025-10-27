@@ -2,8 +2,8 @@ using Dates
 using SMTPClient
 using Base: run
 
-const EMAIL_SENDER = "tagessauger@gmail.com"
-const APP_PASSWORD = "zdvqwqatenaxhdnj"
+const EMAIL_SENDER = ".."
+const APP_PASSWORD = "tbf"
 
 function send_email(s::String, m::String)
     formatted_date = Dates.format(now(), "yyyy.mm.dd_At_HH:MM:SS")

@@ -1,7 +1,7 @@
 # === Configuration Variables ===
 
 # Rclone
-const RCLONE_REMOTE = "gdrive:TagesschauData"
+const RCLONE_REMOTE = "gdrive: tobefilled"
 
 # Email Settings
 const EMAIL_RECIPIENTS = [
